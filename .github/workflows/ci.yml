@@ -1,0 +1,14 @@
+name: CI
+# The Distag workbook is confidential and never committed, so CI runs the
+# synthetic-data tests (model logic, leakage, metrics, bridges); tests that need
+# the real file skip themselves. Locally, `make all-tasks` runs everything.
+on: [push, pull_request]
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+      - run: uv sync --locked
+      - run: uv run ruff check src tests app
+      - run: uv run pytest -q

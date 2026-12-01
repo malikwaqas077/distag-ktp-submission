@@ -1,0 +1,28 @@
+# Light and dark are both defined, so viewers can switch in the ⋮ menu → Settings → Theme
+# (Light / Dark / Use system setting). The default follows the viewer's OS setting.
+[theme]
+font = "sans serif"
+
+[theme.light]
+primaryColor = "#0f4a96"
+backgroundColor = "#f6f7f9"
+secondaryBackgroundColor = "#ffffff"
+textColor = "#191919"
+
+[theme.dark]
+primaryColor = "#5aa2f5"
+backgroundColor = "#0f1216"
+secondaryBackgroundColor = "#1a1f26"
+textColor = "#e6e8eb"
+
+[server]
+headless = true
+# Local only by default. The data belongs to Distag: do not expose it without permission.
+address = "localhost"
+port = 8501
+
+[browser]
+gatherUsageStats = false
+
+[client]
+toolbarMode = "minimal"

@@ -1,0 +1,16 @@
+# Local tooling
+.venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+
+# API keys: never commit
+.streamlit/secrets.toml
+.env
+
+# Distag company data and everything generated from it: never committed to this public repository
+data/raw/*.xlsx
+data/processed/
+data/*.duckdb
+data/knowledge/
+reports/

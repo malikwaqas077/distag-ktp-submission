@@ -1,0 +1,2 @@
+Put the task workbook here (Distag_KTP_Candidate_Assessment.xlsx; any name ending .xlsx works),
+then run ./run.sh or run.bat from the repository root.

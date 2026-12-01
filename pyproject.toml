@@ -1,0 +1,53 @@
+[project]
+name = "distag"
+version = "0.1.0"
+description = "Distag KTP take-home: sales data pipeline, dashboard and forecasts"
+authors = [
+    { name = "Waqas Ahmad", email = "malikwaqas077@gmail.com" }
+]
+requires-python = ">=3.11"
+dependencies = [
+    "anthropic>=2.15.0",
+    "duckdb>=1.4,<2",
+    "kaleido>=1.5.2",
+    "markdown>=3.11.4",
+    "openpyxl>=3.1.5",
+    "pandas>=3.1.1",
+    "pandera[pandas]>=0.36.0",
+    "plotly>=6.0.0",
+    "pyarrow>=26.0.1",
+    "pypdf>=7.2.0",
+    "python-pptx>=1.0.2",
+    "scikit-learn>=1.5.0",
+    "streamlit>=1.40.0",
+]
+
+[build-system]
+requires = ["uv_build>=0.13.10,<0.14.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+    "ruff>=0.17.6",
+]
+
+[tool.ruff]
+line-length = 130
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
+
+[tool.ruff.lint.per-file-ignores]
+# HTML/report templates: long lines are prose, wrapping them hurts readability.
+"src/distag/report.py" = ["E501"]
+"src/distag/boardpack.py" = ["E501"]
+"app/dashboard.py" = ["E501"]
+"src/distag/deck.py" = ["E501"]
+"src/distag/slides_html.py" = ["E501"]
+"src/distag/assistant.py" = ["E501"]
+"src/distag/findings.py" = ["E501"]
+"src/distag/ai_reports.py" = ["E501"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
