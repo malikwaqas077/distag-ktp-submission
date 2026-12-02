@@ -1,2 +1,5 @@
 Distag QCS logo and site icon, (c) Distag QCS, downloaded from https://www.distag.com (2026-12-01)
 for this interview demo prepared for Distag QCS. Not to be reused elsewhere without permission.
+
+Fonts in fonts/: Inter, Source Serif 4 and JetBrains Mono (SIL Open Font License, licence files alongside),
+from the @fontsource npm packages, embedded in the PDF reports.

@@ -36,7 +36,13 @@ if [ ! -f .venv/.installed ] || [ requirements.txt -nt .venv/.installed ]; then
 fi
 export PYTHONPATH="$PWD/src${PYTHONPATH:+:$PYTHONPATH}"
 
-# 3. The workbook
+# 3. The workbook (shipped in data/raw/; if it was downloaded next to this folder instead, bring it in)
+if ! ls data/raw/*.xlsx >/dev/null 2>&1; then
+  mkdir -p data/raw
+  for f in ./*.xlsx ../*.xlsx ../../*.xlsx; do
+    if [ -f "$f" ]; then cp "$f" data/raw/ && say "Found the workbook at $f and copied it into data/raw/"; break; fi
+  done
+fi
 if ! ls data/raw/*.xlsx >/dev/null 2>&1; then
   mkdir -p data/raw
   echo

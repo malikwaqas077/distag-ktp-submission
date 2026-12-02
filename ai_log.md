@@ -71,8 +71,8 @@ and management summary per the Distag build plan.
 
 ## 2026-11-27 (evening) · Cursor agent session
 
-The entry above ("Tasks 2–3 + reports") was produced by **Cursor's agent**, not Claude Code: my Claude usage limit
-had been reached. Recorded here so Section C names both tools.
+The entry above ("Tasks 2–3 + reports") was produced by **Cursor's agent**, not Claude Code. Recorded here so
+Section C names both tools.
 
 ## 2026-11-28 · Review of the Cursor build, and the end-to-end rebuild (Claude Code)
 

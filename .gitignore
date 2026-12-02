@@ -8,8 +8,7 @@ __pycache__/
 .streamlit/secrets.toml
 .env
 
-# Distag company data and everything generated from it: never committed to this public repository
-data/raw/*.xlsx
+# Generated on every run (rebuilt from the workbook by run.sh / run.bat); the workbook itself IS included
 data/processed/
 data/*.duckdb
 data/knowledge/

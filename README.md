@@ -12,20 +12,15 @@ forecast that is 45% more accurate than the spreadsheet rule of thumb, and a sho
 
 - **Live demo:** https://waqas-thinkcentre-m91p.tail92ae0.ts.net:8443 runs on my own machine with everything set up,
   including the Ask Sprocket assistant. It will be taken down after the recruitment process.
-- Offline copies were emailed with the submission: the whole dashboard in one HTML file (opens in any browser),
+- Offline copies are in the Google Drive folder linked in the submission email: the whole dashboard in one HTML file (opens in any browser),
   screenshots of every page, the technical report (Section A methods and evaluation, Section C AI declaration) and a
   one-page management summary.
 
-**B. Run everything with one command** (Python 3.11 or newer)
+**B. Run it yourself: one click** (needs Python 3.11 or newer)
 
-1. Clone this repository, then copy the task workbook you sent (e.g. `Distag_KTP_Candidate_Assessment.xlsx`, any name ending `.xlsx`) into `data/raw/`.
-   It is Distag's data, so it is not shipped with the code.
-2. Run one of:
-
-```
-./run.sh        # macOS / Linux
-run.bat         # Windows
-```
+1. Get the code: **Code → Download ZIP** on GitHub and unzip it (or `git clone` the repository).
+   The task workbook is already included in `data/raw/`, so there is nothing to copy.
+2. **Windows:** double-click `run.bat`. **macOS / Linux:** run `./run.sh` in a terminal.
 
 It creates `.venv`, installs the pinned `requirements.txt`, rebuilds everything from the workbook (clean data, forecasts,
 insights, board pack, PDFs, slides), runs the tests and opens the live dashboard on http://localhost:8501.
@@ -125,7 +120,7 @@ Tests that need the confidential workbook skip themselves; the rest run in CI on
 
 ## Data protection
 
-The analysis is of Distag QCS's commercial sales data. The workbook is not included in this package; the code reads it
-from `data/raw/`. Please do not publish the outputs without Distag's permission. The dashboard listens on localhost only.
+The analysis is of Distag QCS's commercial sales data. The workbook is included in `data/raw/` so the package runs
+as delivered; please do not publish it or the outputs without Distag's permission. The dashboard listens on localhost only.
 
 AI usage is logged in [`ai_log.md`](ai_log.md) and declared in Section C of the technical report.
